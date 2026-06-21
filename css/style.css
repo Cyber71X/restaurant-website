@@ -1,0 +1,51 @@
+/* Global Reset & Typography */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Full container wide navigation menu with mouse hover effect */
+.navbar .nav-link {
+    position: relative;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #ffc107 !important; /* Changes text to gold on hover */
+}
+
+.navbar .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 1rem;
+    background-color: #ffc107;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after {
+    width: calc(100% - 2rem);
+}
+
+/* Image Zoom effect for Dish Detail Page */
+.zoom-container {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.zoom-container img {
+    transition: transform 0.5s ease;
+}
+
+.zoom-container:hover img {
+    transform: scale(1.2);
+}
+
+/* Footer styling */
+footer {
+    background-color: #111;
+    color: #bbb;
+}
